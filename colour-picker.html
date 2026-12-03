@@ -79,7 +79,7 @@ h2{font-size:14px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute
 
     <h2>Tayyar combinations</h2>
     <div class="presets" id="presets"></div>
-    <div class="rec"><b>Salah (number 1 se 3):</b> top aur frame lakri ke rakhna behtar hai: mazboot, aur istri aur kharoonch se jaldi kharab nahi hote. Darwaze aur panel halke rang (cream, ivory) mein. Poora cream ya golden kaam ki table par jaldi ganda nazar aata hai.</div>
+    <div class="rec"><b>Final 3 options (1 se 3):</b> teeno mein top golden oak hai, jo ammi ko pasand hai. <b>1</b> ek rang (ammi ki pasand), <b>2</b> golden + cream (carpenter ka 2 rang wala modern look), <b>3</b> golden + kaala frame (bhej gayi tasveer jaisa). Neeche se koi bhi hissa alag rang mein bhi dekh sakte hain.</div>
 
     <h2>1. Hissa chunein</h2>
     <div class="chips" id="parts"></div>
@@ -120,6 +120,7 @@ const WOODS = [
   {g:'Naye trend (2026)', id:'walnut', name:'Akhrot (Walnut)', dark:'#2b170c', light:'#5c3a22'},
   {g:'Naye trend (2026)', id:'specialwalnut', name:'Special walnut (darmiyana)', dark:'#4f3220', light:'#87613f'},
   {g:'Naye trend (2026)', id:'whiteoak', name:'White oak', dark:'#b39773', light:'#e3d1b2', contrast:0.6},
+  {g:'Naye trend (2026)', id:'goldenoak', name:'Golden oak (tasveer jaisa)', dark:'#b38a50', light:'#e4c58c', contrast:0.55},
   {g:'Naye trend (2026)', id:'oak', name:'Honey oak', dark:'#9c7748', light:'#d2b07c'},
   {g:'Naye trend (2026)', id:'smokedoak', name:'Smoked oak (dhuwen wala)', dark:'#3d2e22', light:'#7a6250'},
   {g:'Naye trend (2026)', id:'greyoak', name:'Grey / washed oak', dark:'#8d857a', light:'#cfc8bb', contrast:0.6},
@@ -184,9 +185,12 @@ const PARTS = [
 const PART_NAMES = {frame:'Taangein aur frame', top:'Top', front:'Darwaze aur daraz', panel:'Side panel aur back', handle:'Handles'};
 // ordered by recommendation: 1-3 are my picks, the rest are other looks
 const PRESETS = [
-  {name:'1. Teak + cream darwaze', note:'Sab se behtar', set:{frame:'w:teak', top:'w:teak', front:'p:cream', panel:'p:cream', handle:'h:brass'}},
-  {name:'2. Teak + ivory + golden', note:'Halka, golden handle', set:{frame:'w:teak', top:'w:teak', front:'p:ivory', panel:'p:ivory', handle:'h:goldh'}},
-  {name:'3. Oak + cream + brass', note:'Sab se halka, roshan', set:{frame:'w:oak', top:'w:oak', front:'p:cream', panel:'p:cream', handle:'h:brass'}},
+  {name:'1. Poora golden oak', note:'Ek rang, kaale handle', set:{frame:'w:goldenoak', top:'w:goldenoak', front:'w:goldenoak', panel:'w:goldenoak', handle:'h:blackh'}},
+  {name:'2. Golden oak + cream', note:'2 rang, golden handle', set:{frame:'w:goldenoak', top:'w:goldenoak', front:'p:cream', panel:'p:cream', handle:'h:brushedgold'}},
+  {name:'3. Golden oak + kaala frame', note:'Tasveer jaisa, modern', set:{frame:'p:black', top:'w:goldenoak', front:'w:goldenoak', panel:'w:goldenoak', handle:'h:blackh'}},
+  {name:'Teak + cream darwaze', note:'Pehla mashwara', set:{frame:'w:teak', top:'w:teak', front:'p:cream', panel:'p:cream', handle:'h:brass'}},
+  {name:'Teak + ivory + golden', note:'Halka, golden handle', set:{frame:'w:teak', top:'w:teak', front:'p:ivory', panel:'p:ivory', handle:'h:goldh'}},
+  {name:'Oak + cream + brass', note:'Roshan', set:{frame:'w:oak', top:'w:oak', front:'p:cream', panel:'p:cream', handle:'h:brass'}},
   {name:'Sheesham + brass', note:'Classic, gehra', set:{frame:'w:sheesham', top:'w:sheesham', front:'w:sheesham', panel:'w:sheesham', handle:'h:brass'}},
   {name:'Cream + golden', note:'Poora cream', set:{frame:'p:cream', top:'p:cream', front:'p:cream', panel:'p:cream', handle:'h:goldh'}},
   {name:'Golden frame + ivory', note:'Deco paint look', set:{frame:'p:gold', top:'p:ivory', front:'p:ivory', panel:'p:ivory', handle:'h:goldh'}},
