@@ -79,7 +79,7 @@ h2{font-size:14px;text-transform:uppercase;letter-spacing:.05em;color:var(--mute
 
     <h2>Tayyar combinations</h2>
     <div class="presets" id="presets"></div>
-    <div class="rec"><b>Final options (1 se 5):</b> sab mein top golden oak hai (ammi ki pasand). <b>1</b> golden + cream sab se behtar: golden ke saath halka rang zyada khilta hai, aur lamination geele kapre se saaf ho jati hai. <b>2</b> beige: thora garam, dhabbe kam nazar aate hain. <b>3</b> off-white: cream se zyada roshan. <b>4</b> halka grey: modern. <b>5</b> poora golden (ek rang). <b>Dark 1-3</b>: developer wala dark look (walnut, charcoal, kaala). Dark par dhool aur ungliyon ke nishan zyada nazar aate hain. Neeche se koi bhi hissa alag rang mein dekh sakte hain.</div>
+    <div class="rec"><b>Final options (1 se 5):</b> sab mein top golden oak hai (ammi ki pasand). <b>1</b> golden + cream sab se behtar: golden ke saath halka rang zyada khilta hai, aur lamination geele kapre se saaf ho jati hai. <b>2</b> beige: thora garam, dhabbe kam nazar aate hain. <b>3</b> off-white: cream se zyada roshan. <b>4</b> halka grey: modern. <b>5</b> poora golden (ek rang). <b>6-9</b>: aaj kal ke mashhoor halke rang (sage green, teak, white oak, Japandi). Neeche se koi bhi hissa alag rang mein dekh sakte hain.</div>
 
     <h2>1. Hissa chunein</h2>
     <div class="chips" id="parts"></div>
@@ -190,21 +190,10 @@ const PRESETS = [
   {name:'3. Golden oak + off-white', note:'Sab se roshan, saaf', set:{frame:'w:goldenoak', top:'w:goldenoak', front:'p:offwhite', panel:'p:offwhite', handle:'h:brushedgold'}},
   {name:'4. Golden oak + halka grey', note:'Modern, saaf', set:{frame:'w:goldenoak', top:'w:goldenoak', front:'p:greige', panel:'p:greige', handle:'h:brushedgold'}},
   {name:'5. Poora golden oak', note:'Ek rang', set:{frame:'w:goldenoak', top:'w:goldenoak', front:'w:goldenoak', panel:'w:goldenoak', handle:'h:antique'}},
-  {name:'Dark 1. Walnut + charcoal', note:'Developer setup, garam', set:{frame:'w:walnut', top:'w:walnut', front:'p:charcoal', panel:'p:charcoal', handle:'h:gunmetal'}},
-  {name:'Dark 2. Kaala + walnut top', note:'Poora dark, matte', set:{frame:'p:black', top:'w:walnut', front:'p:black', panel:'p:black', handle:'h:gunmetal'}},
-  {name:'Dark 3. Charcoal + golden', note:'Dark, golden handle', set:{frame:'w:smokedoak', top:'w:smokedoak', front:'p:charcoal', panel:'p:charcoal', handle:'h:brushedgold'}},
-  {name:'Teak + cream darwaze', note:'Pehla mashwara', set:{frame:'w:teak', top:'w:teak', front:'p:cream', panel:'p:cream', handle:'h:brass'}},
-  {name:'Teak + ivory + golden', note:'Halka, golden handle', set:{frame:'w:teak', top:'w:teak', front:'p:ivory', panel:'p:ivory', handle:'h:goldh'}},
-  {name:'Oak + cream + brass', note:'Roshan', set:{frame:'w:oak', top:'w:oak', front:'p:cream', panel:'p:cream', handle:'h:brass'}},
-  {name:'Sheesham + brass', note:'Classic, gehra', set:{frame:'w:sheesham', top:'w:sheesham', front:'w:sheesham', panel:'w:sheesham', handle:'h:brass'}},
-  {name:'Cream + golden', note:'Poora cream', set:{frame:'p:cream', top:'p:cream', front:'p:cream', panel:'p:cream', handle:'h:goldh'}},
-  {name:'Golden frame + ivory', note:'Deco paint look', set:{frame:'p:gold', top:'p:ivory', front:'p:ivory', panel:'p:ivory', handle:'h:goldh'}},
-  {name:'Akhrot + kaala', note:'Modern, gehra', set:{frame:'w:walnut', top:'w:walnut', front:'w:walnut', panel:'w:walnut', handle:'h:blackh'}},
-  {name:'Safaid + oak top', note:'Halka, saaf', set:{frame:'p:white', top:'w:oak', front:'p:white', panel:'p:white', handle:'h:chrome'}},
-  {name:'Special walnut + cream', note:'2026 ka trend', set:{frame:'w:specialwalnut', top:'w:specialwalnut', front:'p:cream', panel:'p:cream', handle:'h:brushedgold'}},
-  {name:'White oak + safaid', note:'Halka, Scandinavian', set:{frame:'w:whiteoak', top:'w:whiteoak', front:'p:offwhite', panel:'p:offwhite', handle:'h:nickel'}},
-  {name:'Deodar + sage green', note:'Naya, fresh', set:{frame:'w:deodar', top:'w:deodar', front:'p:sage', panel:'p:sage', handle:'h:brass'}},
-  {name:'Greige + brushed golden', note:'Soft, modern', set:{frame:'w:smokedoak', top:'w:smokedoak', front:'p:greige', panel:'p:greige', handle:'h:brushedgold'}},
+  {name:'6. Oak + sage green', note:'Aaj kal ka trend', set:{frame:'w:oak', top:'w:oak', front:'p:sage', panel:'p:sage', handle:'h:brushedgold'}},
+  {name:'7. Teak (sagwan) + off-white', note:'Classic, garam', set:{frame:'w:teak', top:'w:teak', front:'p:offwhite', panel:'p:offwhite', handle:'h:brass'}},
+  {name:'8. White oak + safaid', note:'Scandinavian, halka', set:{frame:'w:whiteoak', top:'w:whiteoak', front:'p:offwhite', panel:'p:offwhite', handle:'h:brushedgold'}},
+  {name:'9. Natural oak + greige', note:'Japandi, soft', set:{frame:'w:whiteoak', top:'w:whiteoak', front:'p:greige', panel:'p:greige', handle:'h:brushedgold'}},
 ];
 
 // ---------------- wood texture (made in the browser) ----------------
